@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Online Shop</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">My Shop 🛍️</div>
+
+        <button class="cart-button" onclick="openCart()">
+            🛒 Cart (<span id="cart-count">0</span>)
+        </button>
+    </header>
+
+
+    <!-- Main website -->
+    <main>
+
+        <section class="hero">
+            <h1>Welcome to My Shop!</h1>
+
+            <p>Find great products at great prices.</p>
+        </section>
+
+
+        <section class="products">
+
+            <h2>Our Products</h2>
+
+            <div class="product-grid">
+
+                <!-- Product 1 -->
+                <div class="product">
+                    <div class="product-image">👕</div>
+
+                    <h3>Cool T-Shirt</h3>
+
+                    <p class="description">
+                        A comfortable and stylish T-shirt.
+                    </p>
+
+                    <p class="price">$20.00</p>
+
+                    <button onclick="addToCart('Cool T-Shirt', 20)">
+                        Add to Cart
+                    </button>
+                </div>
+
+
+                <!-- Product 2 -->
+                <div class="product">
+                    <div class="product-image">🎧</div>
+
+                    <h3>Wireless Headphones</h3>
+
+                    <p class="description">
+                        Enjoy your music anywhere.
+                    </p>
+
+                    <p class="price">$45.00</p>
+
+                    <button onclick="addToCart('Wireless Headphones', 45)">
+                        Add to Cart
+                    </button>
+                </div>
+
+
+                <!-- Product 3 -->
+                <div class="product">
+                    <div class="product-image">⌚</div>
+
+                    <h3>Smart Watch</h3>
+
+                    <p class="description">
+                        A modern watch for everyday use.
+                    </p>
+
+                    <p class="price">$60.00</p>
+
+                    <button onclick="addToCart('Smart Watch', 60)">
+                        Add to Cart
+                    </button>
+                </div>
+
+
+                <!-- Product 4 -->
+                <div class="product">
+                    <div class="product-image">🎒</div>
+
+                    <h3>Backpack</h3>
+
+                    <p class="description">
+                        A strong backpack for school and travel.
+                    </p>
+
+                    <p class="price">$30.00</p>
+
+                    <button onclick="addToCart('Backpack', 30)">
+                        Add to Cart
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Shopping cart -->
+    <div id="cart" class="cart">
+
+        <div class="cart-content">
+
+            <button class="close-button" onclick="closeCart()">
+                ✕
+            </button>
+
+            <h2>Your Cart 🛒</h2>
+
+            <div id="cart-items">
+                <p>Your cart is empty.</p>
+            </div>
+
+            <div class="cart-total">
+                Total: $<span id="cart-total">0.00</span>
+            </div>
+
+            <button class="checkout-button" onclick="checkout()">
+                Checkout
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
